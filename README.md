@@ -29,12 +29,7 @@ Building scalable, efficient and user-friendly web and mobile applications.
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,nextjs,tailwind,nodejs,python,fastapi,git,github,vscode" />
 </p>
 
-## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/debadutta-dey-3329a821b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
 </p>
 
 ---
