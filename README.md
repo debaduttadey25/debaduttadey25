@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**debaduttadey25/debaduttadey25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>Hey there! 👋</h2>
 
-Here are some ideas to get you started:
+- 👨‍💻 I'm Debadutta Dey
+- 💻 Frontend Developer
+- ⚛️ Working primarily with React.js and JavaScript
+- 🌱 Currently learning Backend Development with Python and FastAPI
+- 🧠 Interested in DSA, System Design and Technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](YOUR_LINKEDIN_URL)
+
+### 💻 Languages / Systems / Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,nextjs,tailwind,nodejs,python,fastapi,git,github,vscode" />
+</p>
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark)
+
+### 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark)
